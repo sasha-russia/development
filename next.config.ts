@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   basePath,
   trailingSlash: true,
   images: { unoptimized: true },
+  experimental: {
+    agentUpgrade: "security",
+  },
 };
 
 export default nextConfig;
